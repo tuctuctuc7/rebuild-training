@@ -20,7 +20,7 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   // Never intercept or cache the private sibling, even under a legacy root scope.
   const path = new URL(event.request.url).pathname;
-  if (path === "/morning" || path.startsWith("/morning/")) return;
+  if (path === "/morning" || path.startsWith("/morning/") || path === "/fuel" || path.startsWith("/fuel/")) return;
   if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
   event.respondWith(fetch(event.request).then((response) => {
     if (response.ok) {
