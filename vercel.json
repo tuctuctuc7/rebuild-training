@@ -4,6 +4,22 @@
   "buildCommand": "npx next build",
   "rewrites": [
     {
+      "source": "/fuel/",
+      "destination": "https://morning-weight-pi.vercel.app/fuel/"
+    },
+    {
+      "source": "/fuel/:path*/",
+      "destination": "https://morning-weight-pi.vercel.app/fuel/:path*/"
+    },
+    {
+      "source": "/fuel",
+      "destination": "https://morning-weight-pi.vercel.app/fuel/"
+    },
+    {
+      "source": "/fuel/:path*",
+      "destination": "https://morning-weight-pi.vercel.app/fuel/:path*"
+    },
+    {
       "source": "/morning/",
       "destination": "https://morning-weight-pi.vercel.app/morning/"
     },
